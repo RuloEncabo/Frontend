@@ -3,7 +3,7 @@ import { Topbar } from "@/components/topbar"
 import { KpiCards } from "@/components/kpi-cards"
 import { PhoneLinesTable } from "@/components/phone-lines-table"
 import { ReplacementLog } from "@/components/replacement-log"
-import { AssignmentGrid } from "@/components/assignment-grid"
+import { UserDevicesGrid } from "@/components/user-devices-grid"
 
 export default function HomePage() {
   return (
@@ -13,14 +13,14 @@ export default function HomePage() {
         <Topbar />
         <main className="p-6 lg:p-8">
           <div className="mb-8">
-            <h1 className="text-3xl font-semibold text-foreground mb-2">Gestión de Líneas y Equipos</h1>
+            <h1 className="text-3xl font-semibold text-foreground mb-2">Gestión de Dispositivos  </h1>
             <p className="text-muted-foreground">Panel de control y administración</p>
           </div>
 
           <KpiCards />
 
           <div className="mt-8">
-            <AssignmentGrid />
+            <UserDevicesGrid />
           </div>
 
           <div className="mt-8">

@@ -10,7 +10,7 @@ export default function EquiposPage() {
         <Topbar />
         <main className="p-6 lg:p-8">
           <div className="mb-8">
-            <h1 className="text-3xl font-semibold text-foreground mb-2">Stock de Equipos</h1>
+            <h1 className="text-3xl font-semibold text-foreground mb-2">Dispositivos</h1>
             <p className="text-muted-foreground">Gestión de celulares y dispositivos</p>
           </div>
 

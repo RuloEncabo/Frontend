@@ -2,7 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Autenticación - Telecom Manager",
+  title: "TI ELTA",
   description: "Inicio de sesión y registro de usuarios",
 }
 

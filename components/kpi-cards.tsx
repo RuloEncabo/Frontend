@@ -1,7 +1,7 @@
 "use client"
 
 import { Card, CardContent } from "@/components/ui/card"
-import { Phone, PhoneOff, Smartphone, Package, Truck, Users, AlertTriangle } from "lucide-react"
+import { Phone, PhoneOff, Smartphone, Package, Truck, Users, AlertTriangle, Laptop, Monitor } from "lucide-react"
 
 const kpis = [
   {
@@ -31,6 +31,20 @@ const kpis = [
     icon: Package,
     color: "text-purple-600",
     bgColor: "bg-purple-50 dark:bg-purple-950/20",
+  },
+  {
+    title: "PCs en Stock",
+    value: "32",
+    icon: Monitor,
+    color: "text-indigo-600",
+    bgColor: "bg-indigo-50 dark:bg-indigo-950/20",
+  },
+  {
+    title: "Notebooks en Stock",
+    value: "28",
+    icon: Laptop,
+    color: "text-violet-600",
+    bgColor: "bg-violet-50 dark:bg-violet-950/20",
   },
   {
     title: "Líneas Flota Propia",

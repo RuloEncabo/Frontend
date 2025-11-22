@@ -5,6 +5,7 @@ import { Sidebar } from "@/components/sidebar"
 import { Topbar } from "@/components/topbar"
 import { LineHistoryTable } from "@/components/line-history-table"
 import { PhoneHistoryTable } from "@/components/phone-history-table"
+import { ComputerHistoryTable } from "@/components/computer-history-table"
 import { AssignLineModal } from "@/components/assign-line-modal"
 import { AssignEquipmentModal } from "@/components/assign-equipment-modal"
 import { Button } from "@/components/ui/button"
@@ -40,6 +41,7 @@ export default function HistorialPage() {
           <div className="space-y-8">
             <LineHistoryTable />
             <PhoneHistoryTable />
+            <ComputerHistoryTable />
           </div>
         </main>
       </div>
