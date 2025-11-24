@@ -13,8 +13,8 @@ const _sourceSerif_4 = V0_Font_Source_Serif_4({ subsets: ['latin'], weight: ["20
 
 export const metadata: Metadata = {
   // <CHANGE> Updated metadata for telecom management system
-  title: "Telecom Manager - Gestión de Líneas y Equipos",
-  description: "Sistema de gestión de líneas telefónicas y equipos móviles corporativos",
+  title: "Gesion de Dispositivos",
+  description: "Sistema de gestión de líneas telefónicas,equipos móviles, Latop y PC corporativos",
   generator: "v0.app",
   icons: {
     icon: [
