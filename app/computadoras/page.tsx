@@ -10,8 +10,12 @@ export default function ComputadorasPage() {
         <Topbar />
         <main className="p-6 lg:p-8">
           <div className="mb-8">
-            <h1 className="text-3xl font-semibold text-foreground mb-2">Gestión de PCs y Notebooks</h1>
-            <p className="text-muted-foreground">Gestion de Dispositivos TI</p>
+            <h1 className="text-4xl font-bold tracking-tight text-foreground">
+                Gestión de PCs y Notebooks
+            </h1>
+            <p className="text-muted-foreground text-base mt-2">
+                Administración centralizada de dispositivos TI
+            </p>
           </div>
 
           <ComputersGrid />

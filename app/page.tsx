@@ -13,8 +13,13 @@ export default function HomePage() {
         <Topbar />
         <main className="p-6 lg:p-8">
           <div className="mb-8">
-            <h1 className="text-3xl font-semibold text-foreground mb-2">Gestión de Dispositivos  </h1>
-            <p className="text-muted-foreground">Panel de control y administración</p>
+            <h1 className="text-4xl font-bold tracking-tight text-primary">
+                Gestión de Dispositivos
+            </h1>
+
+            <p className="text-muted-foreground mt-2">
+              Panel de control y administración de dispositivos TI
+            </p>
           </div>
 
           <KpiCards />
